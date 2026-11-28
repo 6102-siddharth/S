@@ -980,6 +980,7 @@ from products group by category
 -- 13. Employees by job.
 
 
+
 -- 14. Average commission.
 -- 15. Department salary total.
 -- 16. Country-wise customers.
